@@ -1,12 +1,16 @@
 # Exploiting Symmetry in Quantum Reservoir Computing
 
+[![IEEE QAI 2026 Best Paper Award](https://img.shields.io/badge/IEEE%20QAI%202026-Best%20Paper%20Award%20%231-C9A227)](#news)
+[![arXiv](https://img.shields.io/badge/arXiv-2607.01187-B31B1B)](https://arxiv.org/abs/2607.01187)
+[![Talk video](https://img.shields.io/badge/talk-video%2012%3A48-2E7D32)](#conference-talk)
+[![Reproduction checks](https://github.com/eybmits/qrc-symmetry/actions/workflows/validate.yml/badge.svg)](https://github.com/eybmits/qrc-symmetry/actions/workflows/validate.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 > 🏆 **Best Paper Award at IEEE QAI 2026: ranked #1 of all papers.**
 
 Code, saved results, and paper sources for **Exploiting Symmetry in Quantum
 Reservoir Computing** (2026), presented at [IEEE QAI 2026](https://attend.ieee.org/qai-2026/),
 where it won the Best Paper Award.
-
-[![Reproduction checks](https://github.com/eybmits/qrc-symmetry/actions/workflows/validate.yml/badge.svg)](https://github.com/eybmits/qrc-symmetry/actions/workflows/validate.yml)
 
 [Paper on arXiv](https://arxiv.org/abs/2607.01187) ·
 [Conference talk (video)](https://github.com/eybmits/qrc-symmetry/releases/tag/qai2026-best-paper) ·
@@ -26,10 +30,23 @@ quantum advantage or a general weather-forecasting advantage.
 
 - **December 2026:** The paper won the **Best Paper Award** at IEEE QAI 2026,
   ranked #1 of all papers at the conference.
-- **December 2026:** The conference talk is available as a video (12:48, 4K, with
-  English captions) in the [IEEE QAI 2026 release](https://github.com/eybmits/qrc-symmetry/releases/tag/qai2026-best-paper):
-  [download the talk](https://github.com/eybmits/qrc-symmetry/releases/download/qai2026-best-paper/Exploiting_Symmetry_in_QRC_IEEE_QAI_2026_talk.mp4).
-  Its narration uses a synthetic voice, as the video's end card states.
+- **December 2026:** The conference talk is available as a video; see
+  [Conference talk](#conference-talk).
+
+## Conference talk
+
+<a href="https://github.com/eybmits/qrc-symmetry/releases/tag/qai2026-best-paper">
+  <img src="assets/talk-thumbnail.png" width="640"
+       alt="Conference talk: Symmetry as the right inductive bias for quantum reservoirs">
+</a>
+
+The 13-minute talk explains the idea from scratch: what a symmetry in data is,
+where quantum reservoir computing can lose it at the measurement step, and how
+much keeping it helps. It is published in the
+[IEEE QAI 2026 release](https://github.com/eybmits/qrc-symmetry/releases/tag/qai2026-best-paper)
+([download the video](https://github.com/eybmits/qrc-symmetry/releases/download/qai2026-best-paper/Exploiting_Symmetry_in_QRC_IEEE_QAI_2026_talk.mp4),
+12:48, 4K, with English captions). The narration uses a synthetic voice, as the
+video's end card states.
 
 ## Start here
 
@@ -127,6 +144,7 @@ years or climates. The conservative weather subset has a separate 3.621% result.
   [ARTIFACT_CHECKSUMS.sha256](ARTIFACT_CHECKSUMS.sha256) — integrity and packaging checks.
 - [HANDOFF.md](HANDOFF.md) — validation record and maintenance notes.
 - [Makefile](Makefile) — optional shortcuts; run `make` to list them.
+- [assets](assets/) — README images, such as the conference-talk thumbnail.
 
 ## Data and hardware requirements
 
