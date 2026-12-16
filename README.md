@@ -8,6 +8,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 > 🏆 **Best Paper Award at IEEE QAI 2026: ranked #1 of all papers.**
+> ([See the certificate](#news))
 
 **Markus Baumann, Michael Poppel, Thomas Gabor, Maximilian Zorn, Claudia Linnhoff-Popien, Jonas Stein**<br>
 QAR-Lab, LMU Munich · University of Exeter
@@ -26,11 +27,20 @@ results, archived IBM hardware runs, and the paper sources.
 
 ## News
 
-- **December 2026:** The paper won the **Best Paper Award** at
-  [IEEE QAI 2026](https://attend.ieee.org/qai-2026/), ranked #1 of all papers at
-  the conference.
+- **15 December 2026:** The paper won the **Best Paper Award** of the 2nd IEEE
+  International Conference on Quantum Artificial Intelligence
+  ([IEEE QAI 2026](https://attend.ieee.org/qai-2026/), Nottingham), ranked #1 of all
+  papers at the conference.
 - **December 2026:** The conference talk is available as a video; see
   [Conference talk](#conference-talk).
+
+<p align="center">
+  <a href="assets/best-paper-award-certificate.jpg">
+    <img src="assets/best-paper-award-certificate.jpg" width="560"
+         alt="Certificate: The Best Paper Award of the 2nd IEEE International Conference on Quantum Artificial Intelligence (QAI'26, Nottingham) is proudly presented to Markus Baumann, Michael Poppel, Thomas Gabor, Maximilian Zorn, Claudia Linnhoff-Popien and Jonas Stein in recognition of their paper Exploiting Symmetry in Quantum Reservoir Computing. Signed by Dr Amir Pourabdollah, General Chair, 15 December 2026.">
+  </a>
+</p>
+<p align="center"><em>Best Paper Award certificate, IEEE QAI 2026, Nottingham, 15 December 2026.</em></p>
 
 ## At a glance
 
@@ -267,7 +277,7 @@ Paths are under [experiments/paper_experiments](experiments/paper_experiments/).
 | [scripts/validate_handoff.py](scripts/validate_handoff.py), [ARTIFACT_CHECKSUMS.sha256](ARTIFACT_CHECKSUMS.sha256) | Integrity and packaging checks. |
 | [reproduce_all.py](reproduce_all.py), [Makefile](Makefile) | One-command rebuild; optional shortcuts (run `make` to list them). |
 | [HANDOFF.md](HANDOFF.md) | Validation record and maintenance notes. |
-| [assets](assets/) | Images used in this README. |
+| [assets](assets/) | Images used in this README, including the award certificate. |
 
 ## Data and hardware requirements
 
