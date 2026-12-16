@@ -1,7 +1,8 @@
 # Reproducibility and maintenance notes
 
 This is the public research package for *Exploiting Symmetry in Quantum
-Reservoir Computing*, accepted at IEEE QAI 2026. Start with the
+Reservoir Computing*, presented at IEEE QAI 2026, where it received the Best
+Paper Award (ranked #1 of all papers). Start with the
 [README](README.md) for setup and use
 [REPRODUCE.md](experiments/paper_experiments/REPRODUCE.md) for the experiment map.
 
