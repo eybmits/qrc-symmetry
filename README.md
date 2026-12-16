@@ -1,11 +1,15 @@
 # Exploiting Symmetry in Quantum Reservoir Computing
 
+> 🏆 **Best Paper Award at IEEE QAI 2026: ranked #1 of all papers.**
+
 Code, saved results, and paper sources for **Exploiting Symmetry in Quantum
-Reservoir Computing** (2026), accepted at [IEEE QAI 2026](https://attend.ieee.org/qai-2026/).
+Reservoir Computing** (2026), presented at [IEEE QAI 2026](https://attend.ieee.org/qai-2026/),
+where it won the Best Paper Award.
 
 [![Reproduction checks](https://github.com/eybmits/qrc-symmetry/actions/workflows/validate.yml/badge.svg)](https://github.com/eybmits/qrc-symmetry/actions/workflows/validate.yml)
 
 [Paper on arXiv](https://arxiv.org/abs/2607.01187) ·
+[Conference talk (video)](https://github.com/eybmits/qrc-symmetry/releases/tag/qai2026-best-paper) ·
 [Six-page PDF](paper/qai2026/main_6page.pdf) ·
 [Extended PDF](paper/qai2026/main.pdf) ·
 [Detailed reproduction guide](experiments/paper_experiments/REPRODUCE.md)
@@ -17,6 +21,15 @@ classical readout. It studies when this helps learning, using simulations,
 archived IBM hardware measurements, and a fixed subset of real weather data.
 The results are comparisons within the tested QRC designs; they do not establish
 quantum advantage or a general weather-forecasting advantage.
+
+## News
+
+- **December 2026:** The paper won the **Best Paper Award** at IEEE QAI 2026,
+  ranked #1 of all papers at the conference.
+- **December 2026:** The conference talk is available as a video (12:48, 4K, with
+  English captions) in the [IEEE QAI 2026 release](https://github.com/eybmits/qrc-symmetry/releases/tag/qai2026-best-paper):
+  [download the talk](https://github.com/eybmits/qrc-symmetry/releases/download/qai2026-best-paper/Exploiting_Symmetry_in_QRC_IEEE_QAI_2026_talk.mp4).
+  Its narration uses a synthetic voice, as the video's end card states.
 
 ## Start here
 
